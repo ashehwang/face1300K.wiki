@@ -1,7 +1,6 @@
-```
-#PostGres Database Schema
 
-##`Users`
+# PostGres Database Schema
+## `Users`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -14,4 +13,3 @@
 | created_at | datetime |    $1 |
 | updated_at | datetime|    $1 |
 
-```
