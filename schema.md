@@ -40,7 +40,7 @@
 * belongs_to :user (author)
 * `user_id` references to `user`
 
-### `Friends`
+### `Friendships`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -50,3 +50,26 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * indexed, `[user_id, friend_id]` unique
+
+### `FriendRequests`
+
+| column name |  data type  | details |
+|----------|:-------------:|------:|
+| `id` |  integer | not null, primary key |
+| `requestor_id` |  integer   |   not null  |
+| `requestee_id` |  integer   |   not null |
+| `created_at` | datetime |    not null |
+| `updated_at` | datetime|    not null |
+* indexed, `[requestor_id, requestee_id]` unique
+
+### `Likes`
+
+| column name |  data type  | details |
+|----------|:-------------:|------:|
+| `id` |  integer | not null, primary key |
+| `likable_id` |  integer   |   not null  |
+| `likable_type` |  string   |   not null |
+| `user_id` |  integer   |   not null |
+| `created_at` | datetime |    not null |
+| `updated_at` | datetime|    not null |
+* polymorphic as likable
