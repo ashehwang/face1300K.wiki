@@ -22,15 +22,24 @@
         id: 11,
         title: "why is programming so hard",
         body: "if it were easy people won't pay you as much",
-        likedPeopleIds: [12, 15, 34, 124],       
+        likedPeopleIds: [12, 15, 34, 124],
+        commentsIds: [1,2,3]       
       },
       25: {
         id: 25,
         title: "why is state so hard",
         body: "you need more practice",
-        likedPeopleIds: [1, 11, 74, 114],       
+        likedPeopleIds: [1, 11, 74, 114],
+        commentsIds: [1,2,3]        
       }
     },
+   comments: {
+      1: {
+        id: 1,
+        authorId: 12,
+        content: "so sad"
+       },
+    }
   },
   ui: {
     loading: true/false
