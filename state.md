@@ -48,6 +48,6 @@
     login: ["Incorrect username / password"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { id: 25 }
 }
 ```
