@@ -1,0 +1,42 @@
+{
+  entities: {
+    users: {
+      25: {
+        id: 25,
+        username: "ahriteemo",
+        authoredPostsIds: [2,4,5, 12],
+        likedPostsIds: [5, 7, 129],
+        friendsIds: [144, 256]
+      },
+      144: {
+        id: 144,
+        username: "yuroruby",
+        authoredPostsIds: [1,3, 32],
+        likedPostsIds: [2, 5, 12]
+        friendsIds: [25, 43]
+      },
+    },
+    posts: {
+      11: {
+        id: 11,
+        title: "why is programming so hard",
+        body: "if it were easy people won't pay you as much",
+        likedPeopleIds: [12, 15, 34, 124],       
+      },
+      25: {
+        id: 25,
+        title: "why is state so hard",
+        body: "you need more practice",
+        likedPeopleIds: [1, 11, 74, 114],       
+      }
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username / password"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
