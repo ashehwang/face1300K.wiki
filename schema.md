@@ -8,6 +8,8 @@
 | `email` |  string   |   not null, unique |
 | `first_name` |  string   |   not null |
 | `last_name` |  string   |   not null |
+| `birthday` |  string   |   not null |
+| `gender` |  string   |   not null |
 | `password_digest` | string |    not null |
 | `session_token` | string |    not null, unique, indexed |
 | `created_at` | datetime |    not null |
