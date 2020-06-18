@@ -8,12 +8,14 @@
 | `email` |  string   |   not null, unique |
 | `first_name` |  string   |   not null |
 | `last_name` |  string   |   not null |
-| `birthday` |  string   |   not null |
+| `birthday` |  date   |   not null |
 | `gender` |  string   |   not null |
 | `password_digest` | string |    not null |
 | `session_token` | string |    not null, unique, indexed |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
+
+gender: inclusion (male, female, other)
 
 ### `Comments`
 
@@ -22,7 +24,7 @@
 | `id` |  integer | not null, primary key |
 | `user_id` |  integer   |   not null, unique |
 | `body` |  string   |   not null |
-| `parent_comment_id` |  integer   |   optional |
+| `parent_comment_id` |  integer   |  allow null; optional |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * belongs_to :user (author)
@@ -52,6 +54,7 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * indexed, `[user_id, friend_id]` unique
+* create two at a time
 
 ### `FriendRequests`
 
