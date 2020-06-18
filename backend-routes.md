@@ -16,5 +16,5 @@
 * PATCH /api/posts/:id
 * DELETE /api/posts/:id
 #### likes
-* POST /api/posts/:post_id/likes - like a chirp
-* DELETE /api/posts/:post_id/likes - unlike a chirp
+* POST /api/posts/:post_id/likes
+* DELETE /api/posts/:post_id/likes 
