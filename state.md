@@ -5,7 +5,8 @@
       25: {
         id: 25,
         username: "ahriteemo",
-        authoredPostsIds: [2,4,5, 12],
+        authoredPostIds: [2,4,5, 12],
+        authoredCommentIds: [2,4,5, 12],
         likedPostsIds: [5, 7, 129],
         friendsIds: [144, 256]
       },
@@ -13,6 +14,7 @@
         id: 144,
         username: "yuroruby",
         authoredPostsIds: [1,3, 32],
+        authoredCommentIds: [2,4,5, 12],
         likedPostsIds: [2, 5, 12]
         friendsIds: [25, 43]
       },
@@ -46,7 +48,8 @@
   },
   errors: {
     login: ["Incorrect username / password"],
-    chirpForm: ["Chirp body cannot be blank"],
+    post: ["body cannot be blank!"],
+    comment: ["cannot leave a blank comment."]
   },
   session: { id: 25 }
 }
