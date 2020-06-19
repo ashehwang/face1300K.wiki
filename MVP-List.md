@@ -14,10 +14,10 @@ face1300K, a facebook clone, is a social network community that allows users to 
 #### 6. News feed
 #### 7. Friending each other
 
-
-Bonus: Notifications (Tommy Pickles commented on your wall)
-Bonus: Likes
-Bonus: Comments on a comment
-Bonus: Search
-Bonus: Messaging
-Bonus: Pictures/albums
+#### Bonus projects:
+* Notifications (Tommy Pickles commented on your wall)
+* Likes
+* Comments on a comment
+* Search
+* Messaging
+* Pictures/albums
