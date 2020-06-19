@@ -10,6 +10,9 @@
 | `last_name` |  string   |   not null |
 | `birthday` |  date   |   not null |
 | `gender` |  string   |   not null |
+| `bio` |  text   |   (optional) |
+| `hometown` |  string   |   (optional) |
+| `current_city` |  string   |   (optional) |
 | `password_digest` | string |    not null |
 | `session_token` | string |    not null, unique, indexed |
 | `created_at` | datetime |    not null |
@@ -22,7 +25,8 @@ gender: inclusion (male, female, other)
 | column name |  data type  | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
-| `user_id` |  integer   |   not null, unique |
+| `user_id` |  integer   |   not null, indexed |
+| `post_id` |  integer   |   not null, indexed |
 | `body` |  string   |   not null |
 | `parent_comment_id` |  integer   |  allow null; optional |
 | `created_at` | datetime |    not null |
@@ -32,19 +36,20 @@ gender: inclusion (male, female, other)
 * belongs_to :parent_comment
 * `user_id` references to `user`
 
-### `Postings`
+### `Posts`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
 | `user_id` |  integer   |   not null  |
-| `body` |  string   |   not null |
+| `body` |  text   |   not null |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * belongs_to :user (author)
 * `user_id` references to `user`
+* will be able to add picture
 
-### `Friendships`
+### `Friends`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -74,7 +79,7 @@ gender: inclusion (male, female, other)
 | `id` |  integer | not null, primary key |
 | `likable_id` |  integer   |   not null  |
 | `likable_type` |  string   |   not null |
-| `user_id` |  integer   |   not null |
+| `user_id` |  integer   |   not null, indexed |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * polymorphic as likable
