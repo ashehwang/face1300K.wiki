@@ -11,7 +11,7 @@
 | `birthday` |  date   |   not null |
 | `gender` |  string   |   not null |
 | `bio` |  text   |   (optional) |
-| `hometown` |  string   |   (optional) |
+| `home_town` |  string   |   (optional) |
 | `current_city` |  string   |   (optional) |
 | `password_digest` | string |    not null |
 | `session_token` | string |    not null, unique, indexed |
