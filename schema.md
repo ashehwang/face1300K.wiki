@@ -19,6 +19,7 @@
 | `updated_at` | datetime|    not null |
 
 gender: inclusion (male, female, other)
+birthday format: YYYY-MM-DD
 
 ### `Comments`
 
