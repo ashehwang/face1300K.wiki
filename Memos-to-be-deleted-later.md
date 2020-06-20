@@ -33,4 +33,9 @@ Stores Date
 :time (3 bytes)
 Stores Time
 
+
+application controller
+skip_before_action :verify_authenticity_token
+require_login             render json: { base: ['Invalid Credentials'] }, status: 401
+
 ```
