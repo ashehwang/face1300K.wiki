@@ -1,0 +1,20 @@
+Colors to try out: 
+
+#3E4E50 dark slate gray
+#F8BD7F Mellow Apricot
+#FACFAD peach crayola
+#9AC2C5 Opal (light blueish hue)
+#7F9C96 morning blue
+#4D7C8A teal blue
+#A1C181 olivine
+#4C86A8 steel blue
+#B8F2E6 aero blue
+#7EA16B asparagus
+#759EB8 other blue
+#95A78D grey-green
+
+B3CDD1 C7F0BD 55868C 
+
+#B2EDC5 magic mint
+#74A57F forest green
+#BAFFDF
