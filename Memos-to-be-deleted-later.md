@@ -38,4 +38,8 @@ application controller
 skip_before_action :verify_authenticity_token
 require_login             render json: { base: ['Invalid Credentials'] }, status: 401
 
+sessions controller
+            render json: ["Invalid email/password. Please try again."], status: 401
+   make alert at some point
+
 ```
