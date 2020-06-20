@@ -1,3 +1,4 @@
+```
 Colors to try out: 
 
 #3E4E50 dark slate gray
@@ -18,3 +19,5 @@ B3CDD1 C7F0BD 55868C
 #B2EDC5 magic mint
 #74A57F forest green
 #BAFFDF
+
+```
