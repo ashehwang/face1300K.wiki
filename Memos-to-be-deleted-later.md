@@ -20,4 +20,17 @@ B3CDD1 C7F0BD 55868C
 #74A57F forest green
 #BAFFDF
 
+:datetime (8 bytes)
+
+Stores Date and Time formatted YYYY-MM-DD HH:MM:SS
+Useful for columns like birth_date
+:timestamp (4 bytes)
+
+Stores number of seconds since 1970-01-01
+Useful for columns like updated_at, created_at
+:date (3 bytes)
+Stores Date
+:time (3 bytes)
+Stores Time
+
 ```
