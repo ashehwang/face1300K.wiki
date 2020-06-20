@@ -83,3 +83,6 @@ gender: inclusion (male, female, other)
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * polymorphic as likable
+
+### ActiveStorage Table
+* associate with posts
