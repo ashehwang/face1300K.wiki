@@ -4,6 +4,10 @@ classes for CSS:
 .login-form
 .errors-box
 
+.signup-form-container
+.signup-prop-1 "create a new account"
+.signup-prop-2 "it's quick and easy"
+
 Colors to try out: 
 
 #3E4E50 dark slate gray
