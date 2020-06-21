@@ -1,4 +1,9 @@
 ```
+classes for CSS:
+.login-form-container
+.login-form
+.errors-box
+
 Colors to try out: 
 
 #3E4E50 dark slate gray
