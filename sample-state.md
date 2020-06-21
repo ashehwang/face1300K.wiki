@@ -47,7 +47,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username / password"],
+    session: ["Incorrect username / password"],
     post: ["body cannot be blank!"],
     comment: ["cannot leave a blank comment."]
   },
