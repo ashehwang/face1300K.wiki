@@ -22,14 +22,14 @@
     posts: {
       11: {
         id: 11,
-        author_id: 1,
+        user_id: 1,
         title: "why is programming so hard",
         likedPeopleIds: [12, 15, 34, 124],
         commentsIds: [1,2,3]       
       },
       25: {
         id: 25,
-        author_id: 12,
+        user_id: 12,
         body: "why is state so hard",
         likedPeopleIds: [1, 11, 74, 114],
         commentsIds: [1,2,3]        
