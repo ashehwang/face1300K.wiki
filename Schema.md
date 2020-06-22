@@ -86,5 +86,5 @@
 * `likable_type` can reference to comments or posts
 * index on `[likeable_id, likable_type, user_id] unique: true`
 
-### `ActiveStorage Table`
+### `activeStorage table`
 * associate with posts
