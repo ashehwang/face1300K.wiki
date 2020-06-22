@@ -1,6 +1,6 @@
 
 ## PostGres Database Schema
-### `Users`
+### `users`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -17,11 +17,9 @@
 | `session_token` | string |    not null, unique, indexed |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
+* index on `email, session_token, unique: true`
 
-gender: inclusion (male, female, other)
-birthday format: YYYY-MM-DD
-
-### `Comments`
+### `comments`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -32,25 +30,26 @@ birthday format: YYYY-MM-DD
 | `parent_comment_id` |  integer   |  allow null; optional |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
-* belongs_to :user (author)
-* has_many :comments
-* belongs_to :parent_comment
 * `user_id` references to `user`
+* `post_id` references to `post`
+* index on `user_id, post_id`
 
-### `Posts`
+### `posts`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
 | `user_id` |  integer   |   not null  |
+| `reference_id` |  integer   |   not null  |
 | `body` |  text   |   not null |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
-* belongs_to :user (author)
 * `user_id` references to `user`
+* `reference_id` will indicate if it's on news feed or on another user's profile page
 * will be able to add picture
+* index on `user_id`
 
-### `Friends`
+### `friends`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -62,7 +61,7 @@ birthday format: YYYY-MM-DD
 * indexed, `[user_id, friend_id]` unique
 * create two at a time
 
-### `FriendRequests`
+### `friendRequests`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -73,7 +72,7 @@ birthday format: YYYY-MM-DD
 | `updated_at` | datetime|    not null |
 * indexed, `[requestor_id, requestee_id]` unique
 
-### `Likes`
+### `likes`
 
 | column name |  data type  | details |
 |----------|:-------------:|------:|
@@ -84,6 +83,8 @@ birthday format: YYYY-MM-DD
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime|    not null |
 * polymorphic as likable
+* `likable_type` can reference to comments or posts
+* index on `[likeable_id, likable_type, user_id] unique: true`
 
 ### `ActiveStorage Table`
 * associate with posts
