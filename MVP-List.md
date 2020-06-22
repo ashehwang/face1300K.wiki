@@ -2,7 +2,7 @@
 
 face1300K, a facebook clone, is a social network community that allows users to cherish and share their life's important moments via posts, comments, and likes.
 
-#### 1. Hosting on Heroku
+#### 1. Hosting on Heroku (0.5day)
 #### 2. User authentication
 * allows users to sign up, login and logout.
 * render different components depending on login state
