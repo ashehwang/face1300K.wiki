@@ -12,7 +12,7 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 #### `posts`
-* GET /api/posts/:id 
+* GET /api/posts
 * POST /api/posts
 * PATCH /api/posts/:id
 * DELETE /api/posts/:id
