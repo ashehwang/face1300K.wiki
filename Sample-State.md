@@ -4,35 +4,32 @@
     users: {
       25: {
         id: 25,
-        username: "ahriteemo",
-        authoredPostIds: [2,4,5, 12],
-        authoredCommentIds: [2,4,5, 12],
-        likedPostsIds: [5, 7, 129],
-        friendsIds: [144, 256]
+        firstName: Ahri,
+        lastName: Hwang,
+        bio: "I am a lovely cat",
+        homeTown: "Pleasanton",
+        currentCity: "San Francisco",
       },
       144: {
         id: 144,
-        username: "yuroruby",
-        authoredPostsIds: [1,3, 32],
-        authoredCommentIds: [2,4,5, 12],
-        likedPostsIds: [2, 5, 12]
-        friendsIds: [25, 43]
+        firstName: Ashe,
+        lastName: Hwang
       },
     },
     posts: {
       11: {
         id: 11,
         user_id: 1,
-        title: "why is programming so hard",
-        likedPeopleIds: [12, 15, 34, 124],
-        commentsIds: [1,2,3]       
+        body: "why is programming so hard",   
+        photoUrl: "aa.io/photo.cat.jpg",
+        reference_id: 1
       },
       25: {
         id: 25,
         user_id: 12,
         body: "why is state so hard",
-        likedPeopleIds: [1, 11, 74, 114],
-        commentsIds: [1,2,3]        
+        photoUrl: "aa.io/photo/1.jpg",     
+        reference_id: 14
       }
     },
    comments: {
@@ -44,7 +41,7 @@
     }
   },
   ui: {
-    loading: true/false
+    modal
   },
   errors: {
     session: ["Incorrect username / password"],
